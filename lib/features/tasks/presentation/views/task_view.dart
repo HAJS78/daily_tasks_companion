@@ -25,10 +25,10 @@ class TaskScreen extends StatelessWidget
           child: Column(crossAxisAlignment: .start,
             children: [
                          
-                Greetings(),
+                const Greetings(),
                 SizedBox(height:24),
-                Text('Today\'s Task'),
-                Expanded(flex:1,child: TasksList())
+                const Text('Today\'s Task'),
+                const Expanded(flex:1,child: TasksList())
              
               
             ])
