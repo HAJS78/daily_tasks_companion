@@ -16,29 +16,30 @@ class TaskScreen extends StatelessWidget
   Widget build(BuildContext context)
   {
 
-    return  SafeArea(
-      child: Scaffold(appBar:AppBar(title:
+    return  Scaffold(appBar:AppBar(title:
           Center(child: const Text("Today Tasks")),
             
-      ),body:Padding(
-        padding: const EdgeInsets.all(8.0),
-        child: Column(crossAxisAlignment: .start,
-          children: [
-                       
-              Greetings(),
-              SizedBox(height:24),
-              Text('Today\'s Task'),
-              Expanded(flex:1,child: TasksList())
-           
-            
-          ])
+      ),body:SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.all(8.0),
+          child: Column(crossAxisAlignment: .start,
+            children: [
+                         
+                Greetings(),
+                SizedBox(height:24),
+                Text('Today\'s Task'),
+                Expanded(flex:1,child: TasksList())
+             
+              
+            ])
+        ),
       ),
       floatingActionButton: FloatingActionButton(onPressed:()=> showAddScreen(context),child: Icon(Icons.add))
       
 
 
-    )
     );
+    
   
   
   }
