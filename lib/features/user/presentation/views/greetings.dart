@@ -15,7 +15,7 @@ class Greetings extends StatelessWidget
   {
   
     
-    return Row(mainAxisAlignment: MainAxisAlignment.spaceBetween,children:[
+    return 
             
              Column(crossAxisAlignment: CrossAxisAlignment.start, children:[
              Text(DateFormat.yMMMd().format(DateTime.now())),
@@ -33,7 +33,7 @@ class Greetings extends StatelessWidget
              )
              
             
-             ]),
+             ,
                
                      
           
